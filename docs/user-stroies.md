@@ -1,0 +1,2 @@
+# User Stories
+This document outlines various user stories to illustrate how different users might interact with our system. Each user story includes a brief description of the user's role, their goals, and the steps they take to achieve those goals.
